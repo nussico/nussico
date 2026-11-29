@@ -1,9 +1,6 @@
 <div align="center">
 
-```                           
-                                                88                           
-                                                ""                           
-                                                                             
+```                                                  
 8b,dPPYba,   88       88  ,adPPYba,  ,adPPYba,  88   ,adPPYba,   ,adPPYba,   
 88P'   `"8a  88       88  I8[    ""  I8[    ""  88  a8"     ""  a8"     "8a  
 88       88  88       88   `"Y8ba,    `"Y8ba,   88  8b          8b       d8  
